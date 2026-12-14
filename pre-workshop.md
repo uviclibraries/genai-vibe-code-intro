@@ -14,15 +14,15 @@ This workshop is primarily hands-on practice with Generative AI tools to "vibe c
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ivstyyTMIis" title="Make Educational Games in Minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 - **Do you have a Generative AI that you already use for other tasks?** If you do, you can use it for the workshop. If you don't have a GenAI tool that you already use, please make sure you create an account for one of the following GenAI tools before you arrive at the workshop.
     - [**Kiro**](https://kiro.dev/web/){:target="_blank"}. Kiro gives you access to multiple models in one app. With a student account, you get 1000 free credits per month for one year. This is more than enough for you to go through this workshop and VibeCode on your own. To signup for Kiro, click on "Try Kiro Web" on the homepage. 
-    <img src="images/kiro_web.png" style="float:right;width:300px;" alt="decorative">
+    <img src="images/kiro_web.png" " alt="decorative">
     On the next screen, choose AWS Builder ID. 
-    <img src="images/aws_builder_kiro.png" style="float:right;width:300px;" alt="decorative">
+    <img src="images/aws_builder_kiro.png" alt="decorative">
     Here, create an account with your UVic email. Note: Do NOT use any existing personal Amazon account. 
     Follow the steps to create an account. 
     Once you're signed in to Kiro Web, access the settings by clicking on the Gear wheel on the bottom left corner of the screen.
-     <img src="images/kiro_access_settings.png" style="float:right;width:300px;" alt="decorative">
+     <img src="images/kiro_access_settings.png" alt="decorative">
     Click on Student, which should be the second menu item. 
-    <img src="images/kiro_student_settings.png" style="float:right;width:300px;" alt="decorative">
+    <img src="images/kiro_student_settings.png" alt="decorative">
     Follow the steps to confirm you're a student. Note that Kiro uses a third-party service to confirm your student status so any technical issues here need to be followed-up by the third party. 
     - [**Claude**](https://claude.ai){:target="_blank"}. If you'd like your web applications to look pretty, then [Anthropic's Claude](https://claude.ai){:target="_blank"} is one of the best free tools that will allow you do do this without additional prompting.
     - [**Google Gemini**](https://gemini.google.com){:target="_blank"}. If you have a Gmail account then you have a [Google Gemini account](https://gemini.google.com){:target="_blank"} that you can use without creating a new account for another service<br>
