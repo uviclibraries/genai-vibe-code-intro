@@ -22,6 +22,7 @@ This workshop is primarily hands-on practice with Generative AI tools to "vibe c
     Once you're signed in to Kiro Web, access the settings by clicking on the Gear wheel on the bottom left corner of the screen.
      <img src="images/kiro_access_settings.png" style="float:right;width:300px;" alt="decorative">
     Click on Student, which should be the second menu item. 
+    <img src="images/kiro_student_settings.png" style="float:right;width:300px;" alt="decorative">
     Follow the steps to confirm you're a student. Note that Kiro uses a third-party service to confirm your student status so any technical issues here need to be followed-up by the third party. 
     - [**Claude**](https://claude.ai){:target="_blank"}. If you'd like your web applications to look pretty, then [Anthropic's Claude](https://claude.ai){:target="_blank"} is one of the best free tools that will allow you do do this without additional prompting.
     - [**Google Gemini**](https://gemini.google.com){:target="_blank"}. If you have a Gmail account then you have a [Google Gemini account](https://gemini.google.com){:target="_blank"} that you can use without creating a new account for another service<br>
