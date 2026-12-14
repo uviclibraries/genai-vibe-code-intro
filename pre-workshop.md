@@ -14,7 +14,7 @@ This workshop is primarily hands-on practice with Generative AI tools to "vibe c
 <iframe width="560" height="315" src="https://www.youtube.com/embed/ivstyyTMIis" title="Make Educational Games in Minutes" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 - **Do you have a Generative AI that you already use for other tasks?** If you do, you can use it for the workshop. If you don't have a GenAI tool that you already use, please make sure you create an account for one of the following GenAI tools before you arrive at the workshop.
     - [**Kiro**](https://kiro.dev/web/){:target="_blank"}. Kiro gives you access to multiple models in one app. With a student account, you get 1000 free credits per month for one year. This is more than enough for you to go through this workshop and VibeCode on your own. To signup for Kiro, click on "Try Kiro Web" on the homepage. 
-    <img src="images/kiro_web.png" " alt="decorative">
+    <img src="images/kiro_web.png" alt="decorative">
     On the next screen, choose AWS Builder ID. 
     <img src="images/aws_builder_kiro.png" alt="decorative">
     Here, create an account with your UVic email. Note: Do NOT use any existing personal Amazon account. 
